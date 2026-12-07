@@ -1,0 +1,38 @@
+Raza,N,IoU_Medio,Acc_IoU50
+Pug,20,0.7255,0.9
+Chihuahua,20,0.6802,0.85
+Birman,20,0.6753,0.9
+Pomeranian,20,0.6586,0.85
+Japanese Chin,20,0.657,0.9
+Siamese,20,0.6539,0.75
+Basset Hound,20,0.6465,0.8
+Samoyed,20,0.6372,0.85
+British Shorthair,20,0.6278,0.75
+Yorkshire Terrier,20,0.6265,0.7
+English Setter,20,0.6234,0.8
+Havanese,20,0.6108,0.7
+Abyssinian,20,0.6085,0.75
+American Bulldog,20,0.6074,0.8
+Saint Bernard,20,0.6007,0.8
+Persian,20,0.598,0.75
+Leonberger,20,0.5962,0.75
+Bombay,19,0.5896,0.7895
+English Cocker Spaniel,19,0.5893,0.7368
+Sphynx,20,0.5875,0.75
+Keeshond,20,0.578,0.6
+Staffordshire Bull Terrier,20,0.5774,0.7
+Newfoundland,19,0.5767,0.6842
+Shiba Inu,20,0.5764,0.8
+Scottish Terrier,20,0.574,0.65
+American Pit Bull Terrier,20,0.5662,0.7
+Ragdoll,20,0.565,0.65
+Wheaten Terrier,20,0.5513,0.75
+Miniature Pinscher,20,0.5288,0.65
+German Shorthaired,20,0.5252,0.55
+Russian Blue,20,0.509,0.55
+Maine Coon,20,0.499,0.45
+Beagle,20,0.489,0.5
+Boxer,20,0.4746,0.4
+Great Pyrenees,20,0.4702,0.5
+Bengal,19,0.4379,0.4737
+Egyptian Mau,18,0.3246,0.3333

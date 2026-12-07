@@ -1,0 +1,11 @@
+,mAP,mAP_CI95,HitRate@1,HitRate@5,HitRate@10,Precision@5,Recall@10
+0. Baseline Ranking Aleatorio,0.0298,"[0.0294, 0.0302]",0.0327,0.1201,0.2319,0.0254,0.0033
+"1. Baseline Píxeles Crudos Centrados (32x32, Coseno)",0.0403,"[0.0390, 0.0416]",0.0737,0.2619,0.412,0.0628,0.0073
+"2. Baseline Clásico Histograma HSV (512D, Coseno)",0.037,"[0.0360, 0.0380]",0.0832,0.2688,0.4079,0.0628,0.0067
+3. Encoder Coseno 128D (Imagen Completa),0.1526,"[0.1442, 0.1605]",0.3738,0.6835,0.7899,0.316,0.0353
+"4. Ablación Recorte Fijo Central (60%, margen 50%)",0.163,"[0.1543, 0.1714]",0.3874,0.6944,0.824,0.3285,0.038
+5. Control Detector Crop sin margen (0%) + Encoder 128D,0.1503,"[0.1427, 0.1588]",0.3533,0.6821,0.8063,0.3105,0.036
+6. Detector Crop (margen 50%) + Encoder 128D,0.1904,"[0.1812, 0.1997]",0.4407,0.7326,0.8377,0.3637,0.0424
+7. Ablación Pérdida Softmax + Detector Crop,0.206,"[0.1955, 0.2163]",0.3602,0.6849,0.8022,0.3389,0.0402
+8. Compresión Detector Crop + PCA 64D,0.1908,"[0.1815, 0.2000]",0.4325,0.7326,0.8336,0.3613,0.042
+9. Fusión Global+Crop (alpha=0.6) + Encoder 128D,0.2035,"[0.1940, 0.2138]",0.4666,0.7558,0.8472,0.3888,0.0445
